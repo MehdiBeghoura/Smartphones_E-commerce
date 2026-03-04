@@ -58,8 +58,7 @@ The database consists of the following tables:
 - `cancelled_orders`: Logs cancelled order information.
 - `cart`: Manages temporary shopping cart items.
 
-## 🤝 Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📝 License
-This project is open-source and available under the [MIT License](LICENSE).
+
+
+
