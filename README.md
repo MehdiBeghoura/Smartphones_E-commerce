@@ -10,10 +10,9 @@ PhonePortal is a web-based e-commerce platform dedicated to smartphones. It allo
 - **Shopping Cart:** Add products to a cart, update quantities, and manage items before checkout.
 - **User Authentication:** Secure login and registration for customers.
 - **Order Management:** View order history and status (pending, completed, cancelled).
-- **Profile Management:** Update user profile details.
+
 
 ### Administrative Features
-- **Dashboard:** Overview of store statistics.
 - **Product Management:** Add, edit, and delete smartphone listings.
 - **Order Management:** View and process customer orders.
 - **User Management:** View and manage registered users.
