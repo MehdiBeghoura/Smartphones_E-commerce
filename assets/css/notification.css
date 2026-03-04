@@ -1,0 +1,50 @@
+.notification {
+    position: fixed;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    padding: 12px 15px;
+    background-color: #333;
+    color: white;
+    border: 2px solid #2c3e50;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.3s ease;
+    max-width: 300px;
+    min-width: 250px;
+    text-align: center;
+    font-size: 0.95em;
+    visibility: hidden;
+}
+
+.notification.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+.notification.success {
+    background-color: #4CAF50;
+    border-color: #388E3C;
+    color: white;
+}
+
+.notification.error {
+    background-color: #f44336;
+    border-color: #D32F2F;
+    color: white;
+}
+
+.notification.warning {
+    background-color: #FF9800;
+    border-color: #F57C00;
+    color: white;
+}
+
+.notification.hide {
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, -20%);
+}
